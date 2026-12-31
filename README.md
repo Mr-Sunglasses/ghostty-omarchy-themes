@@ -50,27 +50,27 @@ Use any of these as `theme = Omarchy <name>`.
 </tr>
 <tr>
 <td align="center" width="50%"><img src="screenshots/flexoki-light.png" alt="Flexoki Light"><br><b>Flexoki Light</b> <sub>light</sub></td>
+<td align="center" width="50%"><img src="previews/giants.svg" alt="Giants"><br><b>Giants</b> <sub>dark</sub></td>
+</tr>
+<tr>
 <td align="center" width="50%"><img src="screenshots/gruvbox.png" alt="Gruvbox"><br><b>Gruvbox</b> <sub>dark</sub></td>
-</tr>
-<tr>
 <td align="center" width="50%"><img src="screenshots/hackerman.png" alt="Hackerman"><br><b>Hackerman</b> <sub>dark</sub></td>
+</tr>
+<tr>
 <td align="center" width="50%"><img src="screenshots/jade-horse.png" alt="Jade Horse"><br><b>Jade Horse</b> <sub>dark</sub></td>
-</tr>
-<tr>
 <td align="center" width="50%"><img src="screenshots/kanagawa.png" alt="Kanagawa"><br><b>Kanagawa</b> <sub>dark</sub></td>
+</tr>
+<tr>
 <td align="center" width="50%"><img src="screenshots/last-horizon.png" alt="Last Horizon"><br><b>Last Horizon</b> <sub>dark</sub></td>
-</tr>
-<tr>
 <td align="center" width="50%"><img src="screenshots/lumon.png" alt="Lumon"><br><b>Lumon</b> <sub>dark</sub></td>
+</tr>
+<tr>
 <td align="center" width="50%"><img src="screenshots/lupine.png" alt="Lupine"><br><b>Lupine</b> <sub>light</sub></td>
-</tr>
-<tr>
 <td align="center" width="50%"><img src="screenshots/matte-black.png" alt="Matte Black"><br><b>Matte Black</b> <sub>dark</sub></td>
-<td align="center" width="50%"><img src="screenshots/miasma.png" alt="Miasma"><br><b>Miasma</b> <sub>dark</sub></td>
 </tr>
 <tr>
+<td align="center" width="50%"><img src="screenshots/miasma.png" alt="Miasma"><br><b>Miasma</b> <sub>dark</sub></td>
 <td align="center" width="50%"><img src="screenshots/nord.png" alt="Nord"><br><b>Nord</b> <sub>dark</sub></td>
-<td align="center" width="50%"><img src="screenshots/ristretto.png" alt="Ristretto"><br><b>Ristretto</b> <sub>dark</sub></td>
 </tr>
 <tr>
 <td align="center" width="50%"><img src="screenshots/rose-pine.png" alt="Rose Pine Dawn"><br><b>Rose Pine Dawn</b> <sub>light</sub></td>
